@@ -6,6 +6,18 @@ public class car {
 	
 	private String brand;
 	
+	public car(engine engine, String brand) {
+		this.engine = engine;
+		this.brand = brand;
+		
+	}
 	
+	void startcar() {
+		engine.start();
+	}
 	
+	void stopcar() {
+		engine.stop();
+
+	}
 }
